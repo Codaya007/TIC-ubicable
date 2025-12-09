@@ -1,0 +1,95 @@
+# Learn more https://docs.github.com/en/get-started/getting-started-with-git/ignoring-files
+
+# dependencies
+node_modules/
+
+# Expo
+.expo/
+dist/
+web-build/
+expo-env.d.ts
+
+# Native
+.kotlin/
+*.orig.*
+*.jks
+*.p8
+*.p12
+*.key
+*.mobileprovision
+
+# Metro
+.metro-health-check*
+
+# debug
+npm-debug.*
+yarn-debug.*
+yarn-error.*
+
+# macOS
+.DS_Store
+*.pem
+
+# local env files
+.env*.local
+
+# typescript
+*.tsbuildinfo
+
+# generated native folders
+/ios
+/android
+# Directorio de dependencias de Node
+/node_modules
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.npm
+.yarn
+
+# Archivos de la configuración de Expo (locales)
+# Esto incluye la clave de acceso de Expo y otros datos sensibles
+.expo/local-cli-metrics.json
+.expo/settings.json
+
+# Caché y archivos temporales de Expo
+.expo/web/cache
+.expo/prebuild
+.expo/packager-info.json
+
+# Salidas de compilación (Android/iOS generados por 'expo prebuild' o 'expo run:...')
+/android
+/ios
+
+# Archivos de compilación para la web
+/web-build
+
+# Archivos de caché de Metro (Bundler de React Native)
+/.cache
+/dist
+/build
+
+# Archivos generados de TypeScript y JavaScript (si usas un compilador como Babel/TSC)
+/coverage
+/*.tsbuildinfo
+
+# Variables de entorno local
+# Es común tener un archivo para variables locales que no se sube a Git.
+.env.local
+.env.*.local
+.env
+
+# Archivos específicos del sistema operativo
+.DS_Store
+Thumbs.db
+
+# Configuración del editor de texto (VS Code, etc.)
+.vscode/settings.json
+.vscode/tasks.json
+.vscode/launch.json
+.vscode/extensions.json
+.idea
+*.sublime-project
+*.sublime-workspace
